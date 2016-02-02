@@ -31,5 +31,9 @@ Copy sysstat files into ./plots/<host>/sysstat-files
 
 You will then (hopefully) find the graphs in ./plots/diagrams
 
+# Automate Creation of Graphs #
+
+TODO
+
 
 
