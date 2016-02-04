@@ -1,4 +1,4 @@
-# Installation #
+l# Installation #
 ## Enable Sysstat Data Collection ##
 
     aptitude install sysstat
@@ -34,6 +34,15 @@ You will then (hopefully) find the graphs in ./plots/diagrams
 # Automate Creation of Graphs #
 
 TODO
+
+# Ideas #
+
+## Use gperf ##
+
+    pip install matplotlib
+    pip install gperf
+
+
 
 
 
