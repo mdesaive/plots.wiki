@@ -60,8 +60,17 @@ Leads to errors:
     IndexError: string index out of range
 
 
-## Use Gnuplot-py ##
+## Use Gnuplot-py for Python 3 ##
 
+    pip install numpy
+    
+    git clone https://github.com/oblalex/gnuplot.py-py3k.git
+    cd gnuplot.py-py3k/
+    python setup.py install
+    python demo.py
+
+
+## Use Gnuplot-py for Python 2 ##
     wget http://downloads.sourceforge.net/project/gnuplot-py/Gnuplot-py/1.8/gnuplot-py-1.8.tar.gz
     tar -xzvf gnuplot-py-1.8.tar.gz
     cd gnuplot-py-1.8
