@@ -42,6 +42,23 @@ TODO
     pip install matplotlib
     pip install gperf
 
+Leads to errors:
+
+    $ python ../lib/python2.7/site-packages/gperf/gperf.py -i hera/results/sa02.csv -o diagrams-02/
+
+    rows count: 1
+
+    Traceback (most recent call last):
+      File "../lib/python2.7/site-packages/gperf/gperf.py", line 242, in <module>
+        main()
+      File "../lib/python2.7/site-packages/gperf/gperf.py", line 238, in main
+        graph.process()
+      File "../lib/python2.7/site-packages/gperf/gperf.py", line 67, in process
+        self.generate()
+      File "../lib/python2.7/site-packages/gperf/gperf.py", line 109, in generate
+        if self.header[3] in self.sub_categories:
+    IndexError: string index out of range
+
 
 
 
